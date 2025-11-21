@@ -1,0 +1,9 @@
+<! DOCTYPE htmi>
+<htmi>
+<head>
+<title>Hello World!</title>
+</head>
+<body>
+<hl>Selamat datang di halaman web pertamaku!</hl>
+</body>
+</html>
